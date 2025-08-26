@@ -1,0 +1,1381 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../font/Paperlogy-1Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-2ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-3Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-4Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-5Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-6SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-7Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-8ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-9Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1920px;
+    /* 반응형 */
+    margin: 0 auto;
+    padding: 0 5rem;
+    /* 80px */
+}
+
+.diamond>img, .dia>img {
+    width: 36px;
+    height: 35px;
+}
+
+/* 헤더 영역 */
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: #C2AC9A;
+    font-size: 1.5rem;
+    /* 24px */
+}
+
+.header {
+    width: 100%;
+    padding-top: 2.5rem;
+    /* 40px */
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    height: 79.375rem;
+    /* 1270px */
+    overflow: hidden;
+}
+
+.mainlogo {
+    width: 11.875rem;
+    /* 190px */
+    height: 4.25rem;
+    /* 68px */
+    cursor: pointer;
+}
+
+nav {
+    width: 72.5rem;
+    /* 900px */
+    line-height: 3.75rem;
+    /* 60px */
+}
+
+nav>.mainmenu {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav>ul.mainmenu li {
+    text-align: center;
+    width: 100%;
+    font-family: 'Paperlogy';
+    font-weight: 600;
+    cursor: pointer;
+}
+
+nav>ul.mainmenu>li>ul>li {
+    max-height: 0;
+    overflow: hidden;
+    line-height: 3.125rem;
+    /* 50px */
+    transition: max-height 0.5s ease;
+    background-color: rgba(194, 172, 154, 0.5);
+    color: white;
+    font-family: 'Paperlogy';
+    font-weight: 500;
+}
+
+nav>ul.mainmenu>li ul li a {
+    color: white;
+    font-size: 1.125rem;
+}
+
+nav>ul.mainmenu li>a {
+    position: relative;
+    color: rgba(194, 172, 154);
+    text-decoration: none;
+}
+
+nav>ul.mainmenu>li:hover>a {
+    color: white;
+}
+
+nav>ul.mainmenu>li>a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+    width: 100%;
+    height: 3px;
+    background-color: rgba(194, 172, 154, 1);
+    /* 언더라인 색상 */
+    transition: transform 0.3s ease;
+}
+
+nav > ul.mainmenu>li:hover>a::after {
+    transform: translateX(-50%) scaleX(1);
+}
+
+nav > ul>li:hover>ul>li {
+    width: 100%;
+    display: block;
+    background-color: rgba(194, 172, 154, 0.5);
+    color: white;
+    font-family: 'Paperlogy';
+    font-weight: 500;
+    max-height: 3.125rem;
+    /* 50px */
+}
+
+nav > ul.mainmenu li ul li:hover {
+    background-color: rgba(194, 172, 154);
+}
+
+nav > ul.mainmenu li ul li:hover a {
+    color: black;
+}
+
+.login {
+    width: 6.25rem;
+    /* 100px */
+    padding-top: 0.625rem;
+    display: flex;
+    justify-content: flex-start;
+    gap: 1.8125rem;
+    /* 29px */
+}
+
+.login img {
+    width: 2.375rem;
+    height: 2.375rem;
+    /* 38px */
+    display: block;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: 4px;
+    position: absolute;
+    right: 3.45%;
+    display: none;
+}
+.hamburger span {
+    width: 30px;
+    height: 2px;
+    border-radius: 50px;
+    background-color: white;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.video-section {
+    position: relative;
+    background-image:
+        linear-gradient(to bottom,
+            rgba(0, 0, 0, 0) 50%,
+            rgba(49, 47, 48, 0.6) 83%,
+            rgba(49, 47, 48, 1) 100%),
+        url(../images/top-seciton/videoplayback.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.video-section::before {
+    content: "";
+    display: block;
+    padding-top: 56.25%;
+    /* 비율 박스 생성 */
+}
+
+.circletext,
+.circletext2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes rotateReverse {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-360deg);
+    }
+}
+
+.circletext {
+    width: 20.9375rem;
+    height: 20.9375rem;
+    top: 60%;
+    left: 75%;
+    animation: rotate 60s linear infinite;
+    transform-origin: center center;
+}
+
+.circletext2 {
+    width: 35rem;
+    height: 35rem;
+    top: 32%;
+    left: 82%;
+    animation: rotateReverse 60s linear infinite;
+    transform-origin: center center;
+}
+
+.theone,
+.only {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+.theone {
+    width: 26.8125rem;
+    height: 39.5rem;
+    top: 20%;
+    left: 7%;
+}
+
+.only {
+    width: 31.625rem;
+    height: 13.5rem;
+    top: 38%;
+    left: 14%;
+}
+
+
+.fixed {
+    position: fixed;
+    bottom: 2rem;
+    /* ✅ 브라우저 하단에서 고정 거리 */
+    right: 30px;
+    /* ✅ 브라우저 오른쪽에서 고정 거리 */
+    width: 6.125rem;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+}
+
+/* 팝업창 */
+
+.event,
+.top {
+    width: 98px;
+    height: 98px;
+    border: 1px solid #C2AC9A;
+    border-radius: 50%;
+    position: relative;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    background-color: #312F30;
+    cursor: pointer;
+}
+
+.event {
+    margin-bottom: 0.5rem;
+}
+
+.event>a,
+.top>a {
+    color: #C2AC9A;
+    font-family: 'Paperlogy';
+    font-weight: 400;
+    font-size: 18px;
+    /* 18px */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.event:hover,
+.top:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.event:hover>a,
+.top:hover>a {
+    color: black;
+}
+
+/* 오버레이 전체 */
+.popup-overlay {
+    display: none;
+    /* 기본 숨김 */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+/* 팝업 박스 */
+.popup-content {
+    position: relative;
+    width: 610px;
+    margin: 5% auto;
+    /* 상단에서 10% 내려오고 가로 가운데 정렬 */
+    padding: 0.3125rem;
+    background: gray;
+}
+
+.popup-content>img {
+    width: 600px;
+}
+
+/* 닫기 버튼 */
+.close-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    /* 8px 12px */
+    font-size: 1.5rem;
+    /* 24px */
+    cursor: pointer;
+}
+
+
+
+/* 트레이너 더 알아보기/푸터 영역 */
+
+.more-section {
+    background-image: url(../images/footer/gym.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: 30.375rem;
+    /* 486px */
+    background-color: black;
+    cursor: pointer;
+}
+
+.more {
+    text-align: center;
+    padding-top: 9.375rem;
+    /* 150px */
+}
+
+.more>h1 {
+    font-family: 'Paperlogy';
+    font-weight: 600;
+    font-size: 2.5rem;
+    /* 40px */
+    color: white;
+}
+
+.more>h1:nth-child(1) {
+    font-weight: 400;
+    margin-bottom: 1.875rem;
+    /* 30px */
+}
+
+.more>h1:nth-child(2) {
+    margin-bottom: 4rem;
+    /* 64px */
+}
+
+.more>.moretext {
+    width: 17.6875rem;
+    /* 283px */
+    height: 4.0625rem;
+    /* 65px */
+    border: 1px solid #C2AC9A;
+    border-radius: 50px;
+    z-index: 10;
+    margin-left: 50%;
+    transform: translate(-50%);
+}
+
+.more>.moretext:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    z-index: 0;
+}
+
+.more>.moretext:hover p {
+    color: black;
+}
+
+.more>.moretext>p {
+    font-family: 'Paperlogy';
+    font-weight: 700;
+    font-size: 1.875rem;
+    /* 30px */
+    line-height: 3.75rem;
+    /* 60px */
+    text-align: center;
+    color: #C2AC9A;
+}
+
+.footer-section {
+    background-color: #060506;
+    width: 100%;
+    height: 30.0625rem;
+    /* 481px */
+    font-size: 16px;
+}
+
+.footer {
+    display: flex;
+}
+
+.footer-lr {
+    width: 81.25rem;
+    /* 1300px */
+    height: 16.25rem;
+    /* 260px */
+    margin-top: 8.125rem;
+    /* 130px */
+    display: flex;
+}
+
+.footerlogo {
+    width: 18.8125rem;
+    margin-top: 5%;
+    margin-right: 5%;
+    object-fit: contain;
+}
+
+.footer-left,
+.footer-right {
+    color: #C2AC9A;
+    font-family: 'Paperlogy';
+    font-size: 1.125rem;
+    /* 18px */
+    font-weight: 300;
+}
+
+.footer-left {
+    width: 35.125rem;
+    /* 562px */
+    margin-right: 26.875rem;
+    /* 430px */
+}
+
+.footer-right {
+    width: 35.125rem;
+    /* 562px */
+}
+
+.address-1,
+.ceo-1,
+.number-1,
+.business-number-1 {
+    font-weight: 400;
+}
+
+.number-2 {
+    font-weight: 200;
+}
+
+.address {
+    display: flex;
+    justify-content: flex-start;
+    /* 왼쪽 정렬 */
+    gap: clamp(0.8rem, 3vw, 3rem);
+}
+
+.ceo,
+.business-number-1,
+.number {
+    display: flex;
+}
+
+.ceo-1,
+.business-number-1>li:nth-child(1) {
+    margin-right: 2.5rem;
+    /* 40px */
+}
+
+.number-1 {
+    margin-right: 5rem;
+    /* 80px */
+}
+
+.number-2 {
+    margin-left: 6.25rem;
+    /* 100px */
+}
+
+.ceo,
+.business-number {
+    margin-top: 4.6875rem;
+    /* 75px */
+}
+
+.address>ul>li,
+.number>ul>li {
+    margin-bottom: 1.4375rem;
+    /* 23px */
+}
+
+.ceo>ul>li {
+    margin-bottom: 1.4375rem;
+    /* 23px */
+}
+
+/* 희진님 */
+
+.middle-section2 {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#323031, #675850);
+    color: #C2AC9A;
+    padding-top: 11rem;
+    position: relative;
+    padding-bottom: 10rem;
+}
+
+.middle-section2 .title {
+    font-family: 'Paperlogy';
+    font-size: 3.125rem;
+    /* 50px */
+    font-weight: 200;
+    padding-top: 5rem;
+    /* 80px */
+}
+
+.middle-section2 h1 {
+    font-family: 'Paperlogy';
+    font-size: 5rem;
+    /* 80px */
+    font-weight: 600;
+    padding: 3.125rem 0 14.375rem 0;
+    /* 50px 0 230px 0 */
+}
+
+.middle-section2 .section2text1 {
+    text-align: center;
+}
+
+/* 3개 트레이너 */
+.trainer {
+    max-width: 1760px;
+    padding-top: 22.5rem;
+}
+
+.trainer .text1 p {
+    font-family: 'Paperlogy';
+    font-family: 300;
+    font-size: 4.6785rem;
+    padding-top: 4rem;
+}
+
+/* 솔루션 */
+.middle-section2 b {
+    font-family: 'Paperlogy';
+    font-weight: 700;
+}
+
+/* 트레이너 이름 */
+.trainer-profile1 .trainer-name {
+    font-weight: 600;
+    font-family: 'Paperlogy';
+    font-size: 2.5rem;
+    padding-bottom: 4rem;
+}
+
+.trainer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.trainer-text1 .trainerleft {
+    width: 50%;
+}
+
+.trainer-text2 .trainerleft {
+    width: 50%;
+}
+
+.trainerleft {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ellipse ~ 경력 */
+.trainer .ellipse {
+    display: flex;
+    padding-bottom: 2.5rem;
+    justify-content: space-between;
+}
+
+.trainer .ellipse>div {
+    display: flex;
+}
+
+/* flex 못줘서 padding right 줌 */
+.ellipse img {
+    padding-right: 2.5rem;
+}
+
+
+/* 대회 ~ 년도 */
+.trainer-text1 p {
+    font-family: 'Paperlogy';
+    font-size: 2.5rem;
+    font-weight: 300;
+}
+
+/* 남민지 트레이너 이미지 */
+.trainer-text2 .trainerimg {
+    padding-top: 3%;
+}
+
+/* 허민지 트레이너 이미지 건들필요 없음 */
+.trainer-profile2 {
+    padding-top: 5%;
+}
+
+/* 트레이너 이름 */
+.trainer-text2 .trainer-name {
+    font-weight: 600;
+    font-family: 'Paperlogy';
+    font-size: 2.5rem;
+    padding-bottom: 4rem
+}
+
+/* 경력 ~ 년도 */
+.trainer-text2 .ellipse p {
+    font-family: 'Paperlogy';
+    font-size: 2.5rem;
+    font-weight: 300;
+}
+
+.swiper-slide {
+    display: flex;
+    align-items: center;
+}
+
+/* 수진님 css */
+
+/* 새로운 시작 프라이빗하게 변화하다 */
+
+.middle-section1-su {
+    width: 100%;
+    /* height: 336.48vh; */
+    background: linear-gradient(#323031, #675850);
+    position: relative;
+    padding-bottom: 12.5rem;
+    /* 200px */
+}
+
+.ab {
+    font-family: 'Paperlogy';
+    font-weight: 700;
+    font-size: 6.875rem;
+    line-height: 10.125rem;
+    /* background: linear-gradient( rgba(194, 172, 154, 0.5), #C2AC9A 100%);
+    color: transparent;
+    background-clip: text; */
+    color: #C2AC9A;
+    /* -webkit-background-clip: text; */
+    /* -webkit-text-fill-color: transparent; */
+    /* background-clip: text; */
+    margin-left: 9.625rem;
+    padding-top: 2.125rem;
+
+}
+
+.ac {
+    font-family: 'Paperlogy';
+    font-weight: 700;
+    font-size: 6.875rem;
+    line-height: 10.125rem;
+    /* background: linear-gradient( rgba(194, 172, 154, 0.5), #C2AC9A 100%);
+    color: transparent;
+    background-clip: text; */
+    color: #8f7f71;
+    /* -webkit-background-clip: text; */
+    /* -webkit-text-fill-color: transparent; */
+    /* background-clip: text; */
+    margin-left: 9.625rem;
+    padding-top: 2.125rem;
+
+}
+
+.ad {
+    font-family: 'Paperlogy';
+    font-weight: 700;
+    font-size: 6.875rem;
+    line-height: 10.125rem;
+    /* background: linear-gradient( rgba(194, 172, 154, 0.5), #C2AC9A 100%);
+    color: transparent;
+    background-clip: text; */
+    color: #6d6157;
+    /* -webkit-background-clip: text; */
+    /* -webkit-text-fill-color: transparent; */
+    /* background-clip: text; */
+    margin-left: 9.625rem;
+    padding-top: 2.125rem;
+
+}
+
+.pre {
+    /* 1 */
+
+    font-family: 'paperlogy';
+    font-weight: 500;
+    font-size: 3.125rem;
+    color: #FFCEA6;
+    position: absolute;
+    left: calc(50% - 12.5625rem/1.7 + 30rem);
+    ;
+    top: 3.725rem;
+}
+
+.pre-1 {
+    /* 1 */
+
+    position: absolute;
+    width: 12.562rem;
+    height: 22.06;
+    left: calc(50% - 12.5625rem/2 + 30rem);
+    top: 9.75rem;
+
+    font-family: 'Paperlogy';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18.75rem;
+    line-height: 22.0625rem;
+
+
+    /* 보조컬러1 */
+    color: #C2AC9A;
+}
+
+.pre001 {
+    position: absolute;
+    width: 12.562rem;
+    height: 22.06;
+    left: calc(50% - 12.5625rem/2 + 24rem);
+    top: 10.75rem;
+}
+
+.wrap {
+    margin-top: 4.25rem;
+    display: flex;
+    justify-content: center;
+    gap: 3.125rem;
+
+}
+
+.wrap>div>p {
+    font-family: 'Paperlogy';
+    font-weight: 200;
+    font-size: 1.6rem;
+    color: #C2AC9A;
+    text-align: center;
+    margin-top: 1.5rem
+}
+
+
+/* .Checklist img {
+  transition: transform 0.3s ease;
+}
+
+.Checklist img:hover {
+  transform: scale(1.1); 
+}
+.health img {
+  transition: transform 0.3s ease;
+}
+
+.health img:hover {
+  transform: scale(1.1); 
+}
+.body img {
+  transition: transform 0.3s ease; 
+}
+
+.body img:hover {
+  transform: scale(1.1); 
+} */
+
+.using {
+    margin-top: 7rem;
+    margin-bottom: 8rem;
+    /* 200px */
+    justify-items: center;
+    line-height: 4rem;
+
+}
+
+.slog {
+    color: #A48B78;
+    /* 고객들을 위한 SKYGYM 이용 후기 */
+    font-family: 'Paperlogy';
+    font-style: normal;
+    font-family: 'Paperlogy';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 3.125rem;
+    line-height: 6.25rem;
+    text-align: center;
+
+    color: #A48B78;
+
+}
+
+.texttitle {
+    /* 고객들을 위한 SKYGYM 이용 후기 */
+
+    font-family: 'Paperlogy';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 5.625rem;
+    line-height: 6.625rem;
+    text-align: center;
+    letter-spacing: 0.05em;
+    color: #C2AC9A;
+
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+    /* 이미지 간 간격 */
+}
+
+.a,
+.b,
+.c,
+.d {
+    position: relative;
+}
+
+.a,
+.a-hover {
+    position: relative;
+}
+
+.b {
+    margin-top: 14.75rem;
+    position: relative;
+}
+
+.c {
+    margin-top: 18.5rem;
+}
+
+.d {
+    margin-top: 23rem;
+}
+
+.card-container h3 {
+
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Paperlogy';
+    font-weight: 500;
+    font-size: 4.375rem;
+    line-height: 5.6rem;
+    text-align: center;
+    width: 31.25rem;
+    color: #929292;
+
+
+}
+
+.card-container p {
+    width: 25rem;
+    margin-top: 6.25rem;
+    position: absolute;
+
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    font-family: 'Paperlogy';
+
+    font-weight: 400;
+    font-size: 2rem;
+    line-height: 4rem;
+    text-align: center;
+    color: #929292;
+
+}
+
+.b h3 {
+    position: absolute;
+    top: 35%;
+}
+
+.b p {
+    top: 55%;
+    position: absolute;
+}
+
+.c h3 {
+    top: 28%;
+    position: absolute;
+}
+
+.c p {
+    top: 50%;
+    position: absolute;
+}
+
+.d h3 {
+    top: 39%;
+    position: absolute;
+}
+
+.d p {
+    top: 60%;
+    position: absolute;
+}
+
+/* .card는 이미 position: relative; 이므로, .image 내부를 절대위치로 겹치기만 하면 됨 */
+.card .image {
+    position: relative;
+    overflow: hidden;
+    /* 혹시 이미지가 부모를 벗어나면 숨김 */
+}
+
+/* 두 이미지 겹치기 */
+.card .image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
+}
+
+/* 흑백 이미지는 위에, 기본엔 투명 */
+.card .image img:nth-child(2) {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+}
+
+/* 호버 시, 컬러는 투명, 흑백은 불투명 */
+.card:hover .image img:nth-child(1) {
+    opacity: 0;
+}
+
+.card:hover .image img:nth-child(2) {
+    opacity: 1;
+}
+
+/* 텍스트 애니메이션 */
+
+.title>h3,
+.text>p {
+    z-index: 100;
+    opacity: 0;
+    transform: translate(-50%, -50%) translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.card:hover>.title>h3,
+.card:hover>.text>p {
+    opacity: 1;
+    color: white;
+    transform: translate(-50%, -50%) translateY(0px);
+}
+
+
+
+
+
+
+
+
+
+.fadeInUp {
+    animation: fadeInUp 1s ease forwards;
+    opacity: 1;
+}
+
+.zoomOnHover {
+    transition: transform 0.5s ease;
+}
+
+.zoomOnHover:hover {
+    transform: scale(1.2);
+}
+
+
+/* 모바일용 푸터 css */
+.footer-425 {
+    /* width: 420px; */
+    background-color: #060506;
+    color: #C2AC9A;
+    font-family: 'Paperlogy', sans-serif;
+    font-size: 8px;
+    /* 16px */
+    line-height: 1.6;
+    padding: 20px;
+    display: none;
+}
+
+/* 상단 로고 + 메뉴 */
+.footer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo {
+    width: 120px;
+    /* 화면에 맞게 조정 */
+    height: auto;
+    margin-right: 20px;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 50px;
+}
+
+.footer-nav a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 300;
+}
+
+/* 지점 리스트 */
+/* 지점별 리스트 */
+.footer-branches {
+    margin-top: 20px;
+}
+
+/* 각 .branch를 3컬럼 그리드로 배치 */
+.footer-branches .branch {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 12px;
+    /* 컬럼 사이 여백 */
+    align-items: flex-start;
+    margin-bottom: 12px;
+
+    font-size: 8px;
+    line-height: 1.4;
+}
+
+/* 지점명은 고정 폭, 굵게 */
+.branch-name {
+    font-weight: 400;
+    white-space: nowrap;
+    /* 줄바꿈 방지 */
+}
+
+/* 주소 부분은 남은 공간 채우기 */
+.branch-address {
+    font-weight: 200;
+    word-break: keep-all;
+    /* 단어 중간 줄바꿈 방지 */
+}
+
+/* TEL 부분도 한 덩어리로 */
+.branch-tel {
+    white-space: nowrap;
+    font-weight: 200;
+}
+
+/* 대표자 / 이메일 */
+.footer-contact {
+    display: flex;
+    gap: 20px;
+    margin-top: 16px;
+}
+
+.footer-contact>span strong {
+    font-weight: 400;
+}
+
+/* 사업자번호 */
+.footer-business {
+    margin-top: 16px;
+}
+
+.footer-business strong {
+    font-weight: 400;
+}
+
+/* 햄버거 메뉴 */
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: 4px;
+    position: absolute;
+    right: 3.45%;
+    display: none;
+}
+.hamburger span {
+    width: 30px;
+    height: 2px;
+    border-radius: 50px;
+    background-color: white;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 28px;
+  color: white;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+/* 모바일 슬라이드 메뉴 */
+.nav-menu {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 250px;
+  height: 100%;
+  background-color: black;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.2);
+  padding: 60px 20px;
+  transition: right 0.3s ease;
+  z-index: 999;
+}
+
+.nav-menu.active {
+  right: 0;
+}
+
+.nav-menu>ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nav-menu>ul>li {
+  position: relative;
+}
+
+.nav-menu>ul>li>a {
+  text-decoration: none;
+  color: #C2AC9A;
+  font-family: 'Paperlogy';
+  font-weight: 300;
+  font-size: 16px;
+}
+
+.nav-menu>ul>li>ul.submenu {
+  display: none;
+  position: static;
+  background-color: black;
+  padding: 10px;
+  box-shadow: none;
+}
+
+.nav-menu>ul>li.active > ul.submenu {
+  display: block;
+}
+
+.nav-menu>ul>li>ul.submenu>li>a {
+    font-size: 14px;
+    font-family: 'Paperlogy';
+    font-weight: 300;
+}
+
+.nav-menu>ul>li>ul.submenu>li {
+    background-color: black;
+    margin-bottom: 10px;
+    line-height: 12px;
+}
+
+/* 모바일 트레이너 소개 */
+
+.trainer {
+    position: relative;
+}
+
+.mobile-container-1, .mobile-container-2 {
+    width: 220px;
+    height: 120px;
+    background-color: rgba(164,139,120,0.9);
+    border-radius: 10px;
+    color: #312f30;
+    padding: 15px;
+    display: none;
+}
+
+.mobile-container-1 {
+    position: absolute;
+    top: 68%; left: 0%;
+}
+
+.mobile-container-2 {
+    position: absolute;
+    bottom: 3%; right: 0%;
+}
+
+p.mobile-trainername {
+    font-family: 'Paperlogy' ;
+    font-size: 15px; /* 약 20px */
+    font-weight: 600 ;
+    padding-bottom: 16px;
+}
+
+.container .mobile-ellipse p,
+.container .mobile-ellipse span,
+.container ellipse .mobile-year {
+    font-family: 'Paperlogy' !important;
+    font-size: 9px; /* 약 9px */
+}
+
+.mobile-ellipse > div {
+    width: 70%;
+    display: flex;
+}
+
+.mobile-ellipse div span {
+    padding-right: 16px;
+    padding-bottom: 8px;
+}
+
+.mobile-ellipse {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+/* 반응형 */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2열 */
+  gap: 2rem; /* 박스 간 간격 */
+  margin: 0 auto;
+  display: none;
+}
+
+.review {
+  background-color: #1d1b1b;
+  color: #fff0d6;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 240, 214, 0.2);
+  width: 45rem;
+  height: 30rem;
+  text-align: center;
+
+}
+
+.review h1 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+.review p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* 수정 */
+
+.ellipse>div>img { 
+   object-fit: contain;
+   width: 5rem;
+}

@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스카이짐</title>
+
+
+    <!-- Animate.css (애니메이션 효과) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <!-- AOS (스크롤 애니메이션) -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+    <!-- Swiper (슬라이더) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- 파비콘 -->
+    <link rel="shortcut icon" href="favicon.ico">
+
+    <!-- 사용자 정의 CSS -->
+    <link rel="stylesheet" href="css/skygym.css" />
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+
+    <!-- AOS 스크립트 -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Swiper 스크립트 -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- 사용자 정의 JS -->
+    <script src="js/skygym.js"></script>
+</head>
+
+<body style="overflow-x: hidden">
+    <section class="video-section">
+        <header>
+            <!-- 첫 번째 섹션: 메뉴 및 로고 -->
+            <div class="container header">
+                <img class="mainlogo" src="images/header/image 2.png" alt="메인로고">
+                <nav>
+                    <ul class="mainmenu">
+                        <li><a href="#">SKYGYM</a>
+                            <ul>
+                                <li><a href="#">이용후기</a></li>
+                                <li><a href="#">머신시설 설명</a></li>
+                                <li><a href="#">트레이너 경력</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">PROGRAM</a>
+                            <ul>
+                                <li><a href="#">GX 프로그램</a></li>
+                                <li><a href="#">트레이너 소개</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">센터안내</a>
+                            <ul>
+                                <li><a href="#">안락점</a></li>
+                                <li><a href="#">괴정점</a></li>
+                                <li><a href="#">구서점</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">이용안내</a>
+                            <ul>
+                                <li><a href="#">회원권 안내</a></li>
+                                <li><a href="#">오시는 길</a></li>
+                                <li><a href="#">편의시설 안내</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">공지사항</a>
+                            <ul>
+                                <li><a href="#">회원의 소리</a></li>
+                                <li><a href="#">창업문의</a></li>
+                                <li><a href="#">고객센터</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="login">
+                    <a href="#"><img src="images/header/Group 23.png" alt="로그인"></a>
+                    <a href="#"></href><img src="images/header/Group 24.png" alt="회원가입"></a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="fixed">
+                    <button id="openPopup" class="event"><a href="#">EVENT</a></button>
+                    <div class="top"><a href="#">TOP</a></div>
+                </div>
+                <div id="popupOverlay" class="popup-overlay">
+                    <!-- 팝업창 -->
+                    <div class="popup-content">
+                        <span class="close-btn">&times;</span>
+                        <img src="images/popup/popup.jpg" alt="팝업이미지">
+                    </div>
+                </div>
+                <img class="theone" src="images/top-seciton/The One.png" alt="더온리 텍스트">
+                <img class="only  animate__animated animate__backInLeft" src="images/top-seciton/Only.png" alt="원 텍스트">
+                <img class="circletext" src="images/top-seciton/circletext.png" alt="작은원형텍스트">
+                <img class="circletext2" src="images/top-seciton/circletext2.png" alt="큰원형텍스트">
+            </div>
+            <nav class="nav-menu">
+                <div class="close-btn">&times;</div>
+                <ul>
+                    <li>
+                        <a href="#">PROGRAM</a>
+                        <ul class="submenu">
+                            <li><a href="#">GX 프로그램</a></li>
+                            <li><a href="#">PT+(PT) 트레이너 소개</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">센터안내</a>
+                        <ul class="submenu">
+                            <li><a href="#">안락점</a></li>
+                            <li><a href="#">괴정점</a></li>
+                            <li><a href="#">구서점</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">이용안내</a>
+                        <ul class="submenu">
+                            <li><a href="#">회원권 안내</a></li>
+                            <li><a href="#">오시는 길</a></li>
+                            <li><a href="#">편의시설 안내 (구조도)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#">공지사항</a>
+                        <ul class="submenu">
+                            <li><a href="#">회원의 소리</a></li>
+                            <li><a href="#">창업문의</a></li>
+                            <li><a href="#">센터소식</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    </section>
+
+    <main>
+        <!-- 두 번째 섹션: 동영상 삽입 -->
+        <section class="">
+            <!-- 동영상 내용 -->
+        </section>
+        <!-- 세 번째 섹션: 그라데이션 배경 적용 -->
+        <section class="middle-section1-su">
+            <div class="container">
+
+                <!-- 섹션 내용 -->
+                <h1 class="section1-title">
+                    <p class="ab" data-aos="fade-up">새로운 시작</p>
+                    <p class="ac" data-aos="fade-up" data-aos-delay="200">프라이빗하게</p>
+                    <p class="ad" data-aos="fade-up" data-aos-delay="400">변화하다</p>
+                </h1>
+                <h3 class="pre">PREMIUM</h3>
+                <div class="premeium ">
+                    <h1 class="pre-1 ">1</h1>
+                </div>
+                <div class="pre001"><img src="images/premium.png" alt="premeium"></div>
+                <div class="wrap">
+                    <div class="Checklist zoomOnHover"><img src="images/checklist.png" alt="checklist">
+                        <p>Checklist</p>
+                    </div>
+                    <div class="health zoomOnHover"><img src="images/health.png" alt="health">
+                        <p>Health</p>
+                    </div>
+                    <div class="body zoomOnHover"><img src="images/body.png" alt="body">
+                        <p>Body</p>
+                    </div>
+                </div>
+                <div class="using">
+                    <div class="dia"><img src="images/diamond.png" alt="dia"></div>
+                    <h3 class="slog">고객들을 위한 SKYGYM</h3>
+                    <h2 class="texttitle">이용 후기</h2>
+                </div>
+                <div class="review-grid">
+                    <div class="review">
+                        <h1 class="mobile-h1">나만의 운동</h1>
+                        <p class="mobile-p">운동에 집중할 수 있는 프라이빗한<br> 나만의 공간이 마련되어 있어서<br> 너무 좋았어요!
+                        </p>
+                    </div>
+                    <div class="review">
+                        <h1 class="mobile-h1">다이나믹한 시설</h1>
+                        <p class="mobile-p">다양한 운동시설들이 배치되어" <br> "있어서 흥미가 떨어지지 않고 <br>다양한 운동을 즐겨요!
+                        </p>
+                    </div>
+                    <div class="review">
+                        <h1 class="mobile-h1">새로운 공간</h1>
+                        <p class="mobile-p">시설이 깨끗하고 넓어요! 기구도 <br> "다양하고 룸에서 편집치않고 <br>편하게 할 수 있었던 것 같아요
+                        </p>
+                    </div>
+                    <div class="review">
+                        <h1 class="mobile-h1">체계적인 프로그램</h1>
+                        <p class="mobile-p">체계적인 프로그램으로 이루어져 <br>있어서 전문가 선생님들이 <br>친절하게 알려주셨어요
+                        </p>
+                    </div>
+                </div>
+                <div class="card-container">
+                    <div class="card a">
+                        <div class="title">
+                            <h3>"<br>나만의 <br> 운동<br>"</h3>
+                        </div>
+                        <div class="text">
+                            <p>운동에 집중할 수 있는 <br> 프라이빗한 나만의 <br>공간이 이루어져있어서 <br>너무 좋았어요!</p>
+                        </div>
+                        <div class="image"><img src="images/1.컬러.png" alt="#"><img src="images/1.흑백.png" alt=""></div>
+                    </div>
+
+                    <div class="card b">
+                        <div class="title">
+                            <h3>"<br>다이나믹한 <br>시설<br>"</h3>
+                        </div>
+                        <div class="text">
+                            <p>다양한 운동 시설들이<br>배치되어있어서<br>운동 흐름이 끊기지 않고<br>다양하게 즐겨요</p>
+                        </div>
+                        <div class="image"><img src="images/2.컬러.png" alt="#"><img src="images/2.흑백.png" alt=""></div>
+                    </div>
+
+                    <div class="card c">
+                        <div class="title">
+                            <h3>"<br>새로운<br>공간<br>"</h3>
+                        </div>
+                        <div class="text">
+                            <p>시설이 깨끗하고 넓어요!<br>유산소존 따로있고<br>기구도 다양하고<br>많아서 겹치지않고 <br>편하게 할 수 있을것 같아요</p>
+                        </div>
+                        <div class="image"><img src="images/3.컬러.png" alt="#"><img src="images/3.흑백.png" alt=""></div>
+                    </div>
+
+                    <div class="card d">
+                        <div class="title">
+                            <h3>"<br>체계적인 <br> 프로그램<br>"</h3>
+                        </div>
+                        <div class="text">
+                            <p>체계적인 프로그램으로<br>이루어져있어서<br>전문가 선생님들이<br>친절하게 알려주셨어요!</p>
+                        </div>
+                        <div class="image"><img src="images/4.컬러.png" alt="#"><img src="images/4.흑백.png" alt=""></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- 네 번째 섹션: 그라데이션 배경 적용 -->
+        <section class="middle-section2">
+            <div class="container">
+                <div class="section2text1">
+                    <span class="diamond">
+                        <img src="images/img/Rectangle 218.png" alt="diamond">
+                    </span>
+                    <p class="title">한 차원 높은 SKYGYM</p>
+                    <h1>차별화된 운동기구만을 내세웁니다.</h1>
+                </div>
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="images/img/1.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images/img/2.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images/img/3.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images/img/4.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="images/img/5.jpg" alt=""></div>
+                    </div>
+                </div>
+                <div class="trainer trainer-text1">
+                    <div class="trainerleft">
+                        <div class="text1" data-aos="fade-right">
+                            <p>고객에게</p>
+                            <p>수준높은</p>
+                            <p><b>솔루션</b>을 제공합니다.</p>
+                        </div>
+                        <div class="trainer-profile1" data-aos="fade-right" data-aos-delay="400">
+                            <p class="trainer-name">남민수 / 트레이너</p>
+                            <div class="ellipse ellipse1">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>건강운동 관리사 취득</p>
+                                </div>
+                                <p class="year">2025</p>
+                            </div>
+                            <div class="ellipse ellipse2">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>올림피아 -60kg 3등</p>
+                                </div>
+                                <p class="year">2024</p>
+                            </div>
+                            <div class="ellipse ellipse3">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>30만 유튜브 채널 운영</p>
+                                </div>
+                                <p class="year">2024</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainerimg" data-aos="fade-left" data-aos-delay="700"><img src="images/img/tr1.jpg"
+                            alt="tr1">
+                    </div>
+                    <div class="mobile-container-1">
+                        <p class="mobile-trainername">남민수 / 트레이너</p>
+                        <div class="mobile-text">
+                            <div class="mobile-ellipse">
+                                <div>
+                                    <span>○</span>
+                                    <p>건강운동관리사 취득</p>
+                                </div>
+                                <p class="mobile-year">2025.02</p>
+                            </div>
+                            <div class="mobile-ellipse">
+                                <div>
+                                    <span>○</span>
+                                    <p>올림피아 -60kg 3등</p>
+                                </div>
+                                <p class="mobile-year">2024.09</p>
+                            </div>
+                            <div class="mobile-ellipse">
+                                <div>
+                                    <span>○</span>
+                                    <p>30만 유튜브 채널 운영</p>
+                                </div>
+                                <p class="mobile-year">2024.01</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer trainer-text2">
+                    <div class="trainerimg" data-aos="fade-right" data-aos-delay="700"><img src="images/img/tr2.jpg"
+                            alt="tr1"></div>
+                    <div class="trainerleft">
+                        <div class="text1" data-aos="fade-left">
+                            <p>고객들이</p>
+                            <p>만족하는</p>
+                            <p><b>결과물</b>로 말합니다.</p>
+                        </div>
+                        <div class="trainer-profile2" data-aos="fade-left" data-aos-delay="800">
+                            <p class="trainer-name">허민지 / 수석 트레이너</p>
+                            <div class="ellipse ellipse">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>필라테스 지도 자격증 취득</p>
+                                </div>
+                                <p class="year">2025</p>
+                            </div>
+                            <div class="ellipse ellipse">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>케틀벨 1급 교육과정 수료</p>
+                                </div>
+                                <p class="year">2023</p>
+                            </div>
+                            <div class="ellipse ellipse">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>한국대학교 스포츠지도학과</p>
+                                </div>
+                                <p class="year">2022</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mobile-container-2">
+                        <p class="mobile-trainername">허민지 / 수석트레이너</p>
+                        <div class="mobile-text">
+                            <div class="mobile-ellipse">
+                                <div>
+                                    <span>○</span>
+                                    <p>필라테스 지도 자격증</p>
+                                </div>
+                                <p class="mobile-year">2025.06</p>
+                            </div>
+                            <div class="mobile-ellipse">
+                                <div>
+                                    <span>○</span>
+                                    <p>케틀벨 1급 교육과정 수료</p>
+                                </div>
+                                <p class="mobile-year">2023.07</p>
+                            </div>
+                            <div class="mobile-ellipse">
+                                <div>
+                                    <span>○</span>
+                                    <p>한국대학교 스포츠지도학과</p>
+                                </div>
+                                <p class="mobile-year">2022.02</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="trainer trainer-text1 last-trainer">
+                    <div class="trainerleft">
+                        <div class="text1" data-aos="fade-right" data-aos-delay="700">
+                            <p><b>올바른 운동,</b></p>
+                            <p>확실한 결과만을</p>
+                            <p>만들어나갑니다.</p>
+                        </div>
+                        <div class="trainer-profile1" data-aos="fade-right" data-aos-delay="800">
+                            <p class="trainer-name">이윤석 / 수석 트레이너</p>
+                            <div class="ellipse ellipse1">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>건강운동 관리사 취득</p>
+                                </div>
+                                <p class="year">2025</p>
+                            </div>
+                            <div class="ellipse ellipse2">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>대한보디빌딩 -75lg 1등</p>
+                                </div>
+                                <p class="year">2024</p>
+                            </div>
+                            <div class="ellipse ellipse3">
+                                <div>
+                                    <img src="images/img/Ellipse 26.png" alt="ellipse">
+                                    <p>한국체육대학교 체육학과</p>
+                                </div>
+                                <p class="year">2023</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trainerimg" data-aos="fade-left" data-aos-delay="1000"><img src="images/img/tr3.jpg"
+                            alt="tr3"></div>
+                </div>
+            </div>
+        </section>
+        <!-- 다섯 번째 섹션: 트레이너 더 알아보기 배경 적용 -->
+        <section class="more-section">
+            <div class="container more">
+                <h1>SKYGYM PT+본질은 운동지도입니다.</h1>
+                <h1>더 많은 헬스 트레이너를 만나보고 싶다면</h1>
+                <div class="moretext">
+                    <p>MORE</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-1920">
+        <!-- 여섯 번째 섹션: 배경색 적용 -->
+        <section class="footer-section">
+            <div class="container footer">
+                <img class="footerlogo" src="images/footer/skygymlogo.png" alt="푸터로고">
+                <div class="footer-lr">
+                    <div class="footer-left">
+                        <div class="address">
+                            <ul class="address-1">
+                                <li>안락점</li>
+                                <li>괴정점</li>
+                                <li>구서점</li>
+                            </ul>
+                            <ul>
+                                <li>주소 : 부산시 동래구 안남로 108 화성코아 2층</li>
+                                <li>주소 : 부산광역시 사하구 장평로 440 5층</li>
+                                <li>주소 : 부산광역시 금정구 금강로 441, 7 ~ 9 층</li>
+                            </ul>
+                        </div>
+                        <div class="ceo">
+                            <ul class="ceo-1">
+                                <li>대표자</li>
+                                <li>E-mail</li>
+                            </ul>
+                            <ul>
+                                <li>정희진</li>
+                                <li>wjdskgus123@naver.com</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-right">
+                        <div class="number">
+                            <ul class="number-1">
+                                <li>TEL</li>
+                                <li>TEL</li>
+                                <li>TEL</li>
+                            </ul>
+                            <ul>
+                                <li>051 531 - 5657</li>
+                                <li>051 206 - 5657</li>
+                                <li>051 512 - 5657</li>
+                            </ul>
+                            <ul class="number-2">
+                                <li>센터안내</li>
+                                <li>이용안내</li>
+                                <li>오시는 길</li>
+                                <li>공지사항</li>
+                            </ul>
+                        </div>
+                        <div class="business-number">
+                            <ul class="business-number-1">
+                                <li>사업자 번호</li>
+                                <li>0100-5442-57210</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+    <footer class="footer-425">
+        <!-- 상단: 로고 + 메뉴 -->
+        <div class="footer-header">
+            <img src="images/footer/skygymlogo.png" alt="SKY GYM" class="footer-logo">
+            <nav class="footer-nav">
+                <a href="#">센터안내</a>
+                <a href="#">이용안내</a>
+                <a href="#">오시는 길</a>
+                <a href="#">공지사항</a>
+            </nav>
+        </div>
+
+        <!-- 지점별 주소 + 전화 -->
+        <div class="footer-branches">
+            <div class="branch">
+                <span class="branch-name">안락점</span>
+                <span class="branch-address">주소: 부산시 동래구 안남로 108 화성코아 2층</span>
+                <span class="branch-tel"><strong>TEL</strong> 051) 531 - 5657</span>
+            </div>
+            <div class="branch">
+                <span class="branch-name">괴정점</span>
+                <span class="branch-address">주소: 부산광역시 사하구 장평로 440 5층</span>
+                <span class="branch-tel"><strong>TEL</strong> 051) 206 - 5657</span>
+            </div>
+            <div class="branch">
+                <span class="branch-name">구서점</span>
+                <span class="branch-address">주소: 부산광역시 금정구 금강로 441, 7 ~ 9층</span>
+                <span class="branch-tel"><strong>TEL</strong> 051) 512 - 5657</span>
+            </div>
+        </div>
+
+        <!-- 대표자 / 이메일 -->
+        <div class="footer-contact">
+            <span><strong>대표자</strong> 정희진</span>
+            <span><strong>E-mail</strong> wjdskgus123@naver.com</span>
+        </div>
+
+        <!-- 사업자번호 -->
+        <div class="footer-business">
+            <span><strong>사업자 번호</strong> 0100-5442-57210</span>
+        </div>
+    </footer>
+    <script>
+        AOS.init({
+            once: true,
+        });
+        var swiper = new Swiper(".swiper", {
+            effect: "coverflow",
+            autoplay: {
+                delay: 2500
+            },
+            grabCursor: true,
+            centeredSlides: true,
+            coverflowEffect: {
+                rotate: 0,
+                stretch: 0,
+                depth: 50,
+                modifier: 3,
+                slideShadows: true
+            },
+            keyboard: {
+                enabled: true
+            },
+            mousewheel: {
+                thresholdDelta: 70
+            },
+            loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
+            },
+            // breakpoints 는 반응형 할때 쓰면됨
+            breakpoints: {
+                425: {
+                    slidesPerView: 1
+                },
+                640: {
+                    slidesPerView: 2
+                },
+                768: {
+                    slidesPerView: 2
+                },
+                1024: {
+                    slidesPerView: 3
+                },
+                1560: {
+                    slidesPerView: 3
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,1027 @@
+@media screen and (max-width : 1600px) {
+    html {
+        font-size: 14px;
+    }
+
+    .diamond>img,
+    .dia>img {
+        width: 33px;
+        height: 32px;
+    }
+
+    .event,
+    .top {
+        width: 86px;
+        height: 86px;
+    }
+
+    .event>a,
+    .top>a {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width : 1290px) {
+    html {
+        font-size: 11px;
+    }
+
+    .event,
+    .top {
+        width: 78px;
+        height: 78px;
+    }
+
+    .diamond>img,
+    .dia>img {
+        width: 30px;
+        height: 29px;
+    }
+
+    .event>a,
+    .top>a {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width : 1100px) {
+    html {
+        font-size: 8px;
+    }
+
+    .event,
+    .top {
+        width: 70px;
+        height: 70px;
+    }
+
+    .diamond>img,
+    .dia>img {
+        width: 27px;
+        height: 26px;
+    }
+
+    .event>a,
+    .top>a {
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width : 800px) {
+    html {
+        font-size: 6px;
+    }
+
+    nav ul.mainmenu {
+        display: none;
+    }
+
+    .login {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .diamond>img,
+    .dia>img {
+        width: 24px;
+        height: 23px;
+    }
+
+    .event,
+    .top {
+        width: 66px;
+        height: 66px;
+    }
+
+    .event>a,
+    .top>a {
+        font-size: 10px;
+    }
+
+
+}
+
+
+
+@media screen and (max-width : 600px) {
+    html {
+        font-size: 4px;
+    }
+
+    .mainlogo {
+        width: 59px;
+        height: 21px;
+    }
+
+    .diamond>img,
+    .dia>img {
+        width: 21px;
+        height: 20px;
+    }
+
+    .event,
+    .top {
+        width: 42px;
+        height: 42px;
+    }
+
+    .event>a,
+    .top>a {
+        font-size: 8px;
+    }
+}
+
+@media screen and (max-width : 425px) {
+    html {
+        font-size: 4px;
+    }
+
+    .mainlogo {
+        width: 59px;
+        height: 21px;
+    }
+
+    .footer-1920 {
+        display: none;
+    }
+
+    .footer-425 {
+        display: block;
+    }
+
+    .diamond>img,
+    .dia>img {
+        width: 18px;
+        height: 17px;
+    }
+
+    .event,
+    .top {
+        width: 42px;
+        height: 42px;
+    }
+
+    .mobile-container-1,
+    .mobile-container-2 {
+        display: block;
+    }
+}
+
+@media screen and (max-width : 415px) {
+
+    .footer-nav {
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width : 400px) {
+
+    html {
+        font-size: 2px;
+    }
+
+    .review {
+        width: 150px;
+        height: 100px;
+    }
+
+    .review .mobile-h1 {
+        margin: 5px;
+    }
+}
+
+@media screen and (max-width : 375px) {
+
+    .review>.mobile-h1 {
+        margin-top: 5px;
+    }
+
+    .trainer .text1 p {
+        font-size: 4rem;
+    }
+}
+
+
+@media screen and (max-width : 345px) {
+    html {
+        font-size: 1px;
+    }
+
+    .review {
+        width: 130px;
+        height: 80px;
+    }
+
+    .review>.mobile-h1 {
+        font-size: 3rem;
+        margin: 3px;
+    }
+
+    .review-grid .mobile-p {
+        margin: 0;
+        font-size: 1.7rem;
+        padding: 0;
+    }
+
+}
+
+
+/* 푸터 */
+
+@media (max-width: 1792px) {
+    .footer-lr {
+        width: 1200px;
+    }
+
+    .footer-left {
+        width: 500px;
+        margin-right: 200px;
+    }
+
+    .footer-right {
+        width: 500px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 1522px) {
+    .footer-lr {
+        width: 1000px;
+    }
+
+    .footer-left {
+        width: 420px;
+        margin-right: 160px;
+    }
+
+    .footer-right {
+        width: 420px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 1415px) {
+    .footer-lr {
+        width: 900px;
+    }
+
+    .footer-left {
+        width: 400px;
+        margin-right: 100px;
+    }
+
+    .footer-right {
+        width: 400px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .footer-lr {
+        width: 750px;
+    }
+
+    .footer-left {
+        width: 340px;
+        margin-right: 70px;
+    }
+
+    .footer-right {
+        width: 340px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 10px;
+    }
+}
+
+
+@media (max-width: 1000px) {
+    .footer-lr {
+        width: 650px;
+    }
+
+    .footer-left {
+        width: 300px;
+        margin-right: 60px;
+    }
+
+    .footer-right {
+        width: 300px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 870px) {
+    .footer-lr {
+        width: 550px;
+    }
+
+    .footer-left {
+        width: 240px;
+        margin-right: 40px;
+    }
+
+    .footer-right {
+        width: 240px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 7px;
+    }
+}
+
+@media (max-width: 672px) {
+    .footer-lr {
+        width: 450px;
+    }
+
+    .footer-left {
+        width: 180px;
+        margin-right: 30px;
+    }
+
+    .footer-right {
+        width: 170px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 6px;
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-lr {
+        width: 350px;
+    }
+
+    .footer-left {
+        width: 150px;
+        margin-right: 20px;
+    }
+
+    .footer-right {
+        width: 150px;
+    }
+
+    .footer-section,
+    .footer-section * {
+        font-size: 5px;
+    }
+}
+
+
+/* 수진님 */
+
+@media screen and (max-width: 2157px) {
+    html {
+        font-size: 15px;
+    }
+
+    .pre001>img {
+        width: 400px;
+    }
+}
+
+@media screen and (max-width: 1757px) {
+    html {
+        font-size: 14px;
+    }
+
+    .pre001>img {
+        width: 350px;
+    }
+}
+
+@media screen and (max-width: 1541px) {
+    html {
+        font-size: 13px;
+    }
+
+    .pre001>img {
+        width: 290px;
+    }
+}
+
+@media screen and (max-width: 1243px) {
+    html {
+        font-size: 10px;
+    }
+
+    .pre001>img {
+        width: 230px;
+    }
+}
+
+@media screen and (max-width: 1159px) {
+    html {
+        font-size: 10px;
+    }
+
+    .pre001>img {
+        width: 210px;
+    }
+}
+
+@media screen and (max-width: 1082px) {
+    html {
+        font-size: 10px;
+    }
+
+    .pre001>img {
+        width: 200px;
+    }
+}
+
+@media screen and (max-width: 1155px) {
+    html {
+        font-size: 8px;
+    }
+
+    .pre001>img {
+        width: 190px;
+    }
+}
+
+@media screen and (max-width: 816px) {
+    html {
+        font-size: 8px;
+    }
+
+    .pre001>img {
+        width: 180px;
+    }
+}
+
+@media screen and (max-width: 755px) {
+    html {
+        font-size: 7px;
+    }
+
+    .pre001>img {
+        width: 160px;
+    }
+}
+
+@media screen and (max-width: 722px) {
+    html {
+        font-size: 6px;
+    }
+
+    .pre001>img {
+        width: 130px;
+    }
+}
+
+@media screen and (max-width: 640px) {
+    html {
+        font-size: 5px;
+    }
+
+    .pre001>img {
+        width: 120px;
+    }
+}
+
+@media screen and (max-width: 558px) {
+    html {
+        font-size: 4px;
+    }
+
+    .pre001>img {
+        width: 90px;
+    }
+}
+
+@media screen and (max-width: 485px) {
+    html {
+        font-size: 4px;
+    }
+
+    .pre001>img {
+        width: 90px;
+    }
+}
+
+@media screen and (max-width: 1532px) {
+
+    .wrap img {
+        width: 280px;
+        height: 280px;
+    }
+}
+
+@media screen and (max-width: 1233px) {
+
+    .wrap img {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+@media screen and (max-width: 949px) {
+
+    .wrap img {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+@media screen and (max-width: 665px) {
+
+    .wrap img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media screen and (max-width: 580px) {
+
+    .wrap img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+
+/* 희진님 */
+
+@media screen and (max-width : 1600px) {
+    .middle-section2 {
+        overflow-x: hidden;
+    }
+
+
+    .middle-section2 .trainer .trainerimg>img {
+        width: 600px;
+        height: 800px;
+    }
+
+    html {
+        font-size: 14px;
+    }
+
+    .ellipse img {
+        width: 20%;
+    }
+
+    .swiper {
+        padding-top: 3.125rem;
+        justify-content: space-around;
+    }
+
+    .swiper-slide>img {
+        width: 100%;
+        height: 100%;
+    }
+}
+
+@media screen and (max-width : 1290px) {
+    html {
+        font-size: 11px;
+    }
+
+    .middle-section2 .trainer .trainerimg>img {
+        width: 550px;
+        height: 650px;
+    }
+
+}
+
+@media screen and (max-width : 1100px) {
+    html {
+        font-size: 8px;
+    }
+
+    .ellipse img {
+        width: 18%;
+    }
+
+    .middle-section2 .trainer .trainerimg>img {
+        width: 450px;
+        height: 650px;
+    }
+}
+
+@media screen and (max-width : 800px) {
+    html {
+        font-size: 6px;
+    }
+
+    .ellipse img {
+        width: 16%;
+    }
+
+    .middle-section2 .trainer .trainerimg>img {
+        width: 300px;
+        height: 450px;
+    }
+}
+
+@media screen and (max-width : 600px) {
+    html {
+        font-size: 4px;
+    }
+
+    .ellipse img {
+        width: 14%;
+    }
+
+    .middle-section2 .trainer .trainerimg>img {
+        width: 250px;
+        height: 350px;
+    }
+
+}
+
+@media screen and (max-width : 425px) {
+    html {
+        font-size: 4px;
+    }
+
+    .ellipse img {
+        width: 12%;
+    }
+
+    .middle-section2 .trainer .trainerimg>img {
+        width: 200px;
+        height: 350px;
+        object-fit: contain;
+    }
+
+    .middle-section2 .last-trainer {
+        display: none;
+    }
+
+    .trainer-profile1,
+    .trainer-profile2 {
+        display: none;
+    }
+
+    .trainerleft {
+        margin-left: 10px;
+        margin-top: 40px;
+    }
+
+}
+
+
+/* 팝업창 */
+@media screen and (max-width : 800px) {
+    .popup-content {
+        position: relative;
+        width: 505px;
+        margin: 5% auto;
+        /* 상단에서 10% 내려오고 가로 가운데 정렬 */
+        padding: 0.3125rem;
+        background: gray;
+    }
+
+    .popup-content>img {
+        width: 500px;
+    }
+}
+
+@media screen and (max-width : 600px) {
+    .popup-content {
+        position: relative;
+        width: 405px;
+        margin: 5% auto;
+        /* 상단에서 10% 내려오고 가로 가운데 정렬 */
+        padding: 0.3125rem;
+        background: gray;
+    }
+
+    .popup-content>img {
+        width: 400px;
+    }
+}
+
+@media screen and (max-width : 440px) {
+    .popup-content {
+        position: relative;
+        width: 355px;
+        margin: 5% auto;
+        /* 상단에서 10% 내려오고 가로 가운데 정렬 */
+        padding: 0.3125rem;
+        background: gray;
+    }
+
+    .popup-content>img {
+        width: 350px;
+    }
+}
+
+
+/*  */
+/* /다이아 */
+@media screen and (max-width: 1462px) {
+
+    .dia img {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+@media screen and (max-width: 1220px) {
+
+    .dia img {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media screen and (max-width: 946px) {
+
+    .dia img {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+@media screen and (max-width: 518px) {
+
+    .dia img {
+        width: 8px;
+        height: 8px;
+    }
+}
+
+
+
+
+
+/* 이미지 */
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-8ExtraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Paperlogy';
+    src: url('../fonts/Paperlogy-9Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+
+
+
+
+@media (max-width: 425px) {
+    .review-grid {
+        display: block;
+    }
+
+    .card-container {
+        display: none;
+    }
+}
+
+
+@media screen and (max-width: 425px) {
+    .review-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        /* 2열 */
+        gap: 15px;
+
+        margin: 0 auto;
+
+    }
+
+    .review {
+        background-color: rgb(0, 0, 0, 0.2);
+        color: #91745D;
+
+        border-radius: 20px;
+        text-align: center;
+        font-size: 16px;
+        border: 1px solid #716459;
+
+
+    }
+
+    .review:hover {
+        background-color: rgb(0, 0, 0, 0.2);
+        color: #91745D;
+
+        border-radius: 20px;
+        text-align: center;
+        font-size: 16px;
+        border: 1px solid #C2AC9A;
+
+
+    }
+
+    .review h1 {
+        font-size: 15px;
+        color: #C2AC9A;
+        font-family: 'paperlogy';
+        margin-top: 20px;
+        font-weight: 600;
+    }
+
+    .review p {
+        font-size: 8px;
+        color: #91745D;
+        font-family: 'paperlogy';
+        font-weight: 400;
+        padding-top: 5px;
+
+        line-height: 16px;
+    }
+
+    .card-container {
+        display: none;
+    }
+}
+
+
+/* 반응형 */
+
+@media screen and (max-width:375px) {
+    
+    .theone {
+        width: 120px;
+        height: 130px;
+        object-fit: contain;
+    }
+
+     .only {
+        width: 120px;
+        height: 40px;
+        top: 35%;
+        object-fit: contain;
+     }
+
+    .circletext {
+        width: 60px; height: 60px;
+        top: 40%; left: 60%;
+    }
+
+    .circletext2 {
+        width: 90px; height: 90px;
+        top: 25%; left: 70%;
+    }
+
+    .section1-title>p {
+        font-size: 5rem;
+        left: 5%;
+    }
+
+    .pre {
+        font-size: 2.8rem;
+        top: 3%; left: 69%;
+    }
+
+    .pre-1 {
+        font-size: 13rem;
+        left: 72%;
+    }
+
+    .pre001 {
+        left: 65%;
+    }
+
+    .pre001>img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .popup-content {
+        position: relative;
+        width: 275px;
+        margin: 5% auto;
+        /* 상단에서 10% 내려오고 가로 가운데 정렬 */
+        padding: 0.3125rem;
+        background: gray;
+    }
+
+    .popup-content>img {
+        width: 270px;
+    }
+
+    .hamburger>span {
+        width: 25px;
+        height: 1;
+        margin-bottom: 3px;
+    }
+}
+
+
+@media screen and (max-width:345px) {
+    
+    .theone {
+        width: 100px;
+        height: 110px;
+        object-fit: contain;
+    }
+
+     .only {
+        width: 100px;
+        height: 30px;
+        top: 33%;
+        object-fit: contain;
+     }
+
+    .circletext {
+        width: 60px; height: 60px;
+        top: 35%; left: 60%;
+    }
+
+    .circletext2 {
+        width: 90px; height: 90px;
+        top: 20%; left: 70%;
+    }
+
+    .section1-title>p {
+        font-size: 5rem;
+        left: 5%;
+    }
+
+    .pre {
+        font-size: 2.8rem;
+        top: 3%; left: 69%;
+    }
+
+    .pre-1 {
+        font-size: 13rem;
+        left: 72%;
+    }
+
+    .pre001 {
+        left: 65%;
+    }
+
+    .pre001>img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .middle-section2 .trainer .trainerimg>img{
+        width: 160px;
+        height: 210px;
+        margin-top: 50px;
+    }
+    
+    .trainer .text1 p {
+        font-size: 3rem;
+    }
+
+    .mobile-ellipse > div {
+        width: 100%;
+    }
+
+    .mobile-container-1, .mobile-container-2 {
+        width: 140px;
+        height: 100px;
+        padding: 15px 0 10px 15px;
+    }
+
+    p.mobile-trainername {
+        font-size: 2.5rem;
+        padding-bottom: 10px;
+    }
+
+    .mobile-container-1 .mobile-text {
+        font-size: 5rem;
+    }
+
+    .mobile-container-1 .mobile-text p,
+    .mobile-container-2 .mobile-text p {
+        font-size: 1.8rem;
+    }
+    .mobile-year {
+        display: none;
+    }
+
+    .wrap img {
+        width: 90px;
+        height: 90px;
+    }
+}
